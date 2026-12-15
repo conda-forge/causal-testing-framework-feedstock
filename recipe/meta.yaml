@@ -1,5 +1,5 @@
 {% set name = "causal-testing-framework" %}
-{% set version = "16.1.0" %}
+{% set version = "17.0.0" %}
 {% set python_min = "3.12" %}
 {% set python_max = "3.14" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/causal_testing_framework-{{ version }}.tar.gz
-  sha256: 106ba53914603e39198914ad38b98ce1acdfb49bec88e164575a533f877b7ae2
+  sha256: 424f996073b3d892469b31735dd76125272e5c961fb54d46ef645c87bf385376
 
 build:
   noarch: python
